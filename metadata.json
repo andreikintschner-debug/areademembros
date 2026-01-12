@@ -1,0 +1,13 @@
+
+{
+  "name": "CorpoFit",
+  "short_name": "CorpoFit",
+  "description": "Protocolo CorpoFit - Área de Membros Premium",
+  "theme_color": "#ff6b35",
+  "background_color": "#0a0a0a",
+  "display": "standalone",
+  "orientation": "portrait",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
